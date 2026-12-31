@@ -6,10 +6,11 @@
 
 ## 手元で試す
 
-macOS、Python 3.9 以上、Node.js 26.15.1、npm を想定しています。Python は標準ライブラリのみ使用します。Node.js は MCP SDK の実行に必要です。
+macOS または Linux、Python 3.12、Node.js 26.15.1、npm を想定しています。Python は標準ライブラリのみ使用します。Node.js は MCP SDK の実行に必要です。
 
 ```sh
 npm ci --ignore-scripts
+pm audit
 python3 -IBS test.py
 python3 -IBS test_api.py
 ```
